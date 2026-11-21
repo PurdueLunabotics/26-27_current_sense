@@ -3748,7 +3748,7 @@
 				)
 			)
 		)
-		(property "Footprint" "linear_actuator_footprints:XDCR_ACS772LCB-050B-PFF-T"
+		(property "Footprint" "linear_actuator_footprints:SENSOR5_ACS772LCB-050B-PFF-T_ALM"
 			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3839,7 +3839,7 @@
 				)
 			)
 		)
-		(property "Footprint" "linear_actuator_footprints:XDCR_ACS772LCB-050B-PFF-T"
+		(property "Footprint" "linear_actuator_footprints:SENSOR5_ACS772LCB-050B-PFF-T_ALM"
 			(at 193.04 133.35 0)
 			(hide yes)
 			(show_name no)
