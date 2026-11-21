@@ -1927,9 +1927,9 @@
 			(uuid "e52e1e41-88b3-45cb-897e-72b8c9a90935")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Wizar/Downloads/Gravity_I2C_Address_Shifter.step"
+		(model "${KIPRJMOD}/Gravity_I2C_Address_Shifter.step"
 			(offset
-				(xyz -144.5 88.54 0)
+				(xyz -144.5 88.54 10)
 			)
 			(scale
 				(xyz 1 1 1)
