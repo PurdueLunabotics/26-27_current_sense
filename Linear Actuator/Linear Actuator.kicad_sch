@@ -3748,7 +3748,7 @@
 				)
 			)
 		)
-		(property "Footprint" "linear_actuator_footprints:SENSOR5_ACS772LCB-050B-PFF-T_ALM"
+		(property "Footprint" "linear_actuator_footprints:XDCR_ACS772LCB-050B-PFF-T"
 			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3839,7 +3839,7 @@
 				)
 			)
 		)
-		(property "Footprint" "linear_actuator_footprints:SENSOR5_ACS772LCB-050B-PFF-T_ALM"
+		(property "Footprint" "linear_actuator_footprints:XDCR_ACS772LCB-050B-PFF-T"
 			(at 193.04 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4878,7 +4878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NAU7802KGI:DIP792W45P254L1904H533Q16"
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
 			(at 100.33 82.55 0)
 			(hide yes)
 			(show_name no)
