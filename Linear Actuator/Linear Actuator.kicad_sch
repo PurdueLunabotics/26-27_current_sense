@@ -3244,6 +3244,17 @@
 				)
 			)
 		)
+		(property "MPN" "K104K10X7RF5UH5"
+			(at 187.96 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "99140cf3-83e1-4e75-be59-a5921f2865b6")
 		)
@@ -3471,6 +3482,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 157.48 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFR1193"
 			(at 157.48 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3719,7 +3741,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "ACS772LCB-050B-PFF-T"
+		(property "Datasheet" ""
 			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3732,6 +3754,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 201.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ACS772LCB-050B-PFF-T"
 			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3810,7 +3843,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "ACS772LCB-050B-PFF-T"
+		(property "Datasheet" ""
 			(at 193.04 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3823,6 +3856,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 193.04 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ACS772LCB-050B-PFF-T"
 			(at 193.04 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3992,6 +4036,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 149.86 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FK24X7R1H105KR000"
 			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4301,6 +4356,17 @@
 				(justify bottom)
 			)
 		)
+		(property "MPN" "3557-2"
+			(at 252.73 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1_1"
 			(uuid "083656c8-5a70-46b9-ba55-b33196618042")
 		)
@@ -4468,6 +4534,17 @@
 				)
 			)
 		)
+		(property "MPN" "K104K10X7RF5UH5"
+			(at 177.8 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4819bfbb-8090-43aa-9f79-e5bee7ec5ddb")
 		)
@@ -4540,6 +4617,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 125.73 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "K104K10X7RF5UH5"
 			(at 125.73 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4910,6 +4998,17 @@
 				(justify bottom)
 			)
 		)
+		(property "MPN" "NAU7802KGI"
+			(at 100.33 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c3d845f-ae0e-4105-8875-bb0705b80646")
 		)
@@ -5034,6 +5133,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 123.19 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "Linear Actuator"
 				(path "/7654cd96-f0b3-4936-a874-c4ffab9bd971"
@@ -5098,6 +5208,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 283.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2604-1102"
 			(at 283.21 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5352,6 +5473,17 @@
 				)
 			)
 		)
+		(property "MPN" "K104K10X7RF5UH5"
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fabdcd0f-8e3c-42f7-8e39-21a2738161c4")
 		)
@@ -5422,6 +5554,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 274.32 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2604-1102"
 			(at 274.32 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6207,6 +6350,17 @@
 				(justify bottom)
 			)
 		)
+		(property "MPN" "3557-2"
+			(at 246.38 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1_1"
 			(uuid "0630a6f2-a20a-447c-91c1-90667749b6b1")
 		)
@@ -6442,6 +6596,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 149.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
