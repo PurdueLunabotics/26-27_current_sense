@@ -2204,14 +2204,6 @@
 		(at 118.11 90.17)
 		(uuid "91d410dd-f22b-490d-bab5-b6475db1c08a")
 	)
-	(no_connect
-		(at 176.53 95.25)
-		(uuid "993d4d36-ea1e-4605-a8cf-526c7a2330e7")
-	)
-	(no_connect
-		(at 176.53 99.06)
-		(uuid "ab5a2ba6-4524-4edd-9e91-032423bc0bcd")
-	)
 	(wire
 		(pts
 			(xy 212.09 33.02) (xy 212.09 40.64)
@@ -2241,6 +2233,16 @@
 			(type default)
 		)
 		(uuid "0553846b-408c-4503-a776-45b94573ab52")
+	)
+	(wire
+		(pts
+			(xy 198.12 95.25) (xy 198.12 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "084ebbc7-9b9b-4051-8b54-1857146aa424")
 	)
 	(wire
 		(pts
@@ -2734,6 +2736,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 107.95) (xy 200.66 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4feb610-84f8-4565-b493-19292565dbfc")
+	)
+	(wire
+		(pts
 			(xy 148.59 81.28) (xy 148.59 83.82)
 		)
 		(stroke
@@ -2761,6 +2773,16 @@
 			(type default)
 		)
 		(uuid "a787f956-3642-44ff-976a-797e88206655")
+	)
+	(wire
+		(pts
+			(xy 196.85 105.41) (xy 200.66 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aed66b10-046b-4ede-8e3f-cd6efbdf404b")
 	)
 	(wire
 		(pts
@@ -2821,6 +2843,16 @@
 			(type default)
 		)
 		(uuid "c5e4012f-aa83-4b30-8162-cc7875811a0b")
+	)
+	(wire
+		(pts
+			(xy 200.66 99.06) (xy 200.66 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c65fb946-7013-44db-9319-be0b04981cf4")
 	)
 	(wire
 		(pts
@@ -2891,6 +2923,16 @@
 			(type default)
 		)
 		(uuid "dc4c214f-2668-412b-9bd2-9e16c15c8abe")
+	)
+	(wire
+		(pts
+			(xy 176.53 99.06) (xy 200.66 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc50203f-35fe-4d6b-be85-21fc32adec98")
 	)
 	(wire
 		(pts
@@ -2984,6 +3026,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 102.87) (xy 200.66 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5e0fc00-ff05-4b48-ab0c-2b2fec6b9f59")
+	)
+	(wire
+		(pts
 			(xy 127 44.45) (xy 127 49.53)
 		)
 		(stroke
@@ -3001,6 +3053,16 @@
 			(type default)
 		)
 		(uuid "fd723d88-67a6-49ee-9c2e-6c13f42a1142")
+	)
+	(wire
+		(pts
+			(xy 176.53 95.25) (xy 198.12 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feec1bbc-6aa3-43aa-9e03-9fd386f0ad4f")
 	)
 	(global_label "I_sense_1"
 		(shape input)
@@ -3095,6 +3157,94 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 205.74 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0740348c-4a85-4fcc-a638-1b84b4ad7bee")
+		(property "Reference" "J3"
+			(at 207.01 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04_Socket"
+			(at 207.01 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 205.74 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 205.74 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "636c9f6d-09e0-4626-a7e9-ddbe719d3738")
+		)
+		(pin "4"
+			(uuid "4ae828a3-b713-4f07-a07c-93f96e94d650")
+		)
+		(pin "3"
+			(uuid "ceeff8f4-de08-4de0-878a-a24964289cdd")
+		)
+		(pin "2"
+			(uuid "895eea7d-18a4-4c67-8e93-b80a168524ef")
+		)
+		(instances
+			(project "Linear Actuator"
+				(path "/7654cd96-f0b3-4936-a874-c4ffab9bd971"
+					(reference "J3")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -3344,6 +3494,84 @@
 			(project "Linear Actuator"
 				(path "/7654cd96-f0b3-4936-a874-c4ffab9bd971"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 196.85 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2206eff9-454f-44b6-a94a-f7a649c4df68")
+		(property "Reference" "#PWR025"
+			(at 196.85 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 196.85 109.982 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56e97dd0-2e73-4adc-b398-ae8686ba7b2c")
+		)
+		(instances
+			(project "Linear Actuator"
+				(path "/7654cd96-f0b3-4936-a874-c4ffab9bd971"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6621,6 +6849,84 @@
 			(project "Linear Actuator"
 				(path "/7654cd96-f0b3-4936-a874-c4ffab9bd971"
 					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 193.04 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f10d29ca-1d8f-4bdf-8003-1d3b7ee25849")
+		(property "Reference" "#PWR024"
+			(at 193.04 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 193.04 103.378 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+			(at 193.04 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 193.04 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23af71f6-f91d-4189-8ed2-b687aea98639")
+		)
+		(instances
+			(project "Linear Actuator"
+				(path "/7654cd96-f0b3-4936-a874-c4ffab9bd971"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
