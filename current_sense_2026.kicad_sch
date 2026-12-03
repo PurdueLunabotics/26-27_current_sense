@@ -11,8 +11,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U2"
-				(at 7.62 1.27 0)
+			(property "Reference" "U"
+				(at 0.762 0.762 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -31,7 +31,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Library:DFR1193"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,7 +67,7 @@
 			(symbol "DFR1193_0_1"
 				(rectangle
 					(start -1.27 -1.27)
-					(end 16.51 -19.05)
+					(end 17.78 -19.05)
 					(stroke
 						(width 0)
 						(type default)
@@ -114,10 +114,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin input line
 					(at -3.81 -10.16 0)
 					(length 2.54)
-					(name "SCL_IN"
+					(name "SCL_ADC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -132,10 +132,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin input line
 					(at -3.81 -13.97 0)
 					(length 2.54)
-					(name "SDA_IN"
+					(name "SDA_ADC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -151,7 +151,7 @@
 					)
 				)
 				(pin output line
-					(at 19.05 -17.78 180)
+					(at 20.32 -17.78 180)
 					(length 2.54)
 					(name "RDY"
 						(effects
@@ -169,9 +169,9 @@
 					)
 				)
 				(pin output line
-					(at 19.05 -13.97 180)
+					(at 20.32 -13.97 180)
 					(length 2.54)
-					(name "SDA_OUT"
+					(name "SDA_MCU"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -187,9 +187,9 @@
 					)
 				)
 				(pin output line
-					(at 19.05 -10.16 180)
+					(at 20.32 -10.16 180)
 					(length 2.54)
-					(name "SCL_OUT"
+					(name "SCL_MCU"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -204,8 +204,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at 19.05 -6.35 180)
+				(pin output line
+					(at 20.32 -6.35 180)
 					(length 2.54)
 					(name "GND2"
 						(effects
@@ -222,8 +222,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at 19.05 -2.54 180)
+				(pin output line
+					(at 20.32 -2.54 180)
 					(length 2.54)
 					(name "VCC2"
 						(effects
@@ -2384,7 +2384,7 @@
 			)
 		)
 	)
-	(global_label "SCL_In"
+	(global_label "SCL_ADC"
 		(shape input)
 		(at 143.51 64.77 180)
 		(fields_autoplaced yes)
@@ -2396,7 +2396,7 @@
 		)
 		(uuid "42e127b4-ca40-42f8-b649-ed67a53f7f72")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.2958 64.77 0)
+			(at 132.421 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2432,7 +2432,31 @@
 			)
 		)
 	)
-	(global_label "SDA_In"
+	(global_label "SDA_ADC"
+		(shape input)
+		(at 114.3 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c113894-b399-407f-8d83-59d6e070a4c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.4495 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA_ADC"
 		(shape input)
 		(at 143.51 68.58 180)
 		(fields_autoplaced yes)
@@ -2444,7 +2468,7 @@
 		)
 		(uuid "7cef379f-2bcd-47a5-997f-9535ac374f05")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.9567 68.58 0)
+			(at 132.3605 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2453,30 +2477,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "SDA_In"
-		(shape input)
-		(at 114.3 55.88 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "98e0498f-8795-428e-9ac2-a28f4580d560")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.8533 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -2504,7 +2504,7 @@
 			)
 		)
 	)
-	(global_label "SCL_In"
+	(global_label "SCL_ADC"
 		(shape input)
 		(at 114.3 53.34 0)
 		(fields_autoplaced yes)
@@ -2514,9 +2514,9 @@
 			)
 			(justify left)
 		)
-		(uuid "d5917a8f-82cd-4578-acb8-2396b0032aff")
+		(uuid "cd912feb-ec53-4a46-ad51-6eba65ecc995")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 123.5142 53.34 0)
+			(at 125.389 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
